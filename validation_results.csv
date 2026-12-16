@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept all 24 records,PASS: Accepted 24 records,PASS,Executed validate_input.py on supplied CSV.
+T02,Missing or empty input,Reject empty input,PASS: Input contains no records,PASS,Empty dataset negative case; expected rejection.
+T03,Constraint violation: severity=critical,Reject unsupported severity,PASS: Invalid severity at CSV row 2,PASS,Temporary negative-case record tested against documented severity constraint.

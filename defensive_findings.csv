@@ -1,0 +1,4 @@
+finding_id,priority,title,evidence_from_supplied_data,defensive_recommendation,limitation
+F-01,High,High-severity events marked allow,"EVENT-0004 (LAB-02, login) and EVENT-0022 (LAB-02, configuration_change) are high severity and marked allow.","Review authorization policy, event context and approval records in the authorized lab.",Event rows alone do not prove compromise or incorrect configuration.
+F-02,Medium,Configuration-change activity requires review,"11 configuration_change records appear, with allow, deny and review decisions.","Verify change approvals, least privilege and audit-trail completeness.",Actual configuration snapshots and change payloads are not supplied.
+F-03,Medium,High-severity activity merits triage,10 records are marked high severity.,"Prioritize high-severity records, correlate with lab evidence and document closure or escalation.","No timestamps, identities, source addresses or detailed event payloads are supplied."
